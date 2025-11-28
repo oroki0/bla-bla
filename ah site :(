@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html lang=" pt-br">
 <head>
     <meta charset="UTF-8">
@@ -13,9 +13,14 @@
 <div class="row">
   <div class="item">
     <img src="https://m.media-amazon.com/images/I/91CDaas05ZL.jpg" alt="" height="300">
-    <p>the college droupout</p>
+    <h1>the college dropout</h1> <br>
+    <p>The College Dropout é o álbum de estréia do artista americano de hip-hop Kanye West, lançado em 10 de fevereiro de 2004, pela Roc-A-Fella Records. Foi gravado durante um período de quatro anos, começando em 1999.</p>
+  </div> 
+  <div class="item">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6vJANMhujKsU4FG27IDxrLu5kx_I6Lc7XTA&s" alt="" height="300">
+<h1>late resgistration</h1>
+<p>Late Registration é o segundo álbum de estúdio do rapper americano Kanye West. Foi lançado pela Roc-A-Fella Records a 30 de Agosto de 2005. As sessões de gravação do álbum estenderam-se ao longo de um ano em vários estúdios de gravação situados em Nova Iorque e Hollywood</p>
   </div>
-  <div class="item">Item 2</div>
   <div class="item">Item 3</div>
   <div class="item">item 4</div>
 </div>
